@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>한국119청소년단 소방안전캠프 안내</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #E53935; /* 소방을 상징하는 붉은색 */
+            --secondary-color: #FFB300;
+            --bg-color: #f4f7f6;
+            --text-color: #333;
+        }
+        
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        .app-container {
+            width: 100%;
+            max-width: 480px; /* 모바일 화면 너비 제한 */
+            background-color: #fff;
+            min-height: 100vh;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            position: relative;
+            padding-bottom: 100px; /* 100px로 수정: 하단 전화하기 바가 글씨를 가리지 않도록 여백 확보 */
+        }
+        header {
+            background: linear-gradient(135deg, #FF9800, #F57C00); /* 따뜻한 주황색 그라데이션 */
+            color: #FFEB3B; /* 산뜻한 노란색 */
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.25); /* 가독성을 위한 부드러운 그림자 효과 */
+            padding: 30px 20px;
+            text-align: center;
+            border-bottom-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 1.5rem;
+            font-weight: 900;
+            line-height: 1.3;
+        }
+        header p {
+            margin: 10px 0 0;
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+        
+        .section {
+            padding: 20px;
+            border-bottom: 8px solid var(--bg-color);
+        }
+        .section h2 {
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .info-card {
+            background-color: #fff3f3;
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 10px;
+        }
+        .info-card p {
+            margin: 5px 0;
+            font-size: 0.95rem;
+        }
+        .info-card strong {
+            color: #d32f2f;
+        }
+        ul {
+            padding-left: 20px;
+            margin: 10px 0;
+        }
+        li {
+            margin-bottom: 8px;
+            line-height: 1.5;
+            font-size: 0.95rem;
+        }
+        .alert-box {
+            background-color: #ffebee;
+            border: 2px solid #ef9a9a;
+            border-radius: 8px;
+            padding: 15px;
+            color: #c62828;
+            font-weight: bold;
+        }
+        
+        .tabs {
+            display: flex;
+            margin-bottom: 15px;
+            background-color: #eee;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .tab-btn {
+            flex: 1;
+            padding: 10px;
+            text-align: center;
+            border: none;
+            background: none;
+            font-weight: bold;
+            color: #666;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .tab-btn.active {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        .tab-content {
+            display: none;
+        }
+        .tab-content.active {
+            display: block;
+        }
+        .timeline-item {
+            display: flex;
+            margin-bottom: 15px;
+            align-items: center;
+        }
+        .time {
+            width: 70px;
+            font-weight: bold;
+            color: var(--primary-color);
+            font-size: 0.85rem;
+            flex-shrink: 0;
+            text-align: right;
+            padding-right: 10px;
+        }
+        .desc {
+            background-color: #f9f9f9;
+            padding: 12px;
+            border-radius: 8px;
+            flex-grow: 1;
+            font-size: 0.9rem;
+            border-left: 4px solid var(--secondary-color);
+        }
+        
+        .contact-footer {
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            max-width: 480px;
+            background-color: white;
+            box-shadow: 0 -2px 10px rgba(0,0,0,0.05);
+            padding: 15px 20px;
+            box-sizing: border-box;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 10;
+        }
+        .call-btn {
+            background-color: #4CAF50;
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            display: inline-block;
+            transition: background-color 0.2s;
+        }
+        .call-btn:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+<div class="app-container">
+    <header>
+        <h1>한국119청소년단 대구지부<br>중등부 소방안전캠프</h1>
+        <p>안전하고 즐거운 캠프를 위한 안내장</p>
+    </header>
+
+    <div class="section">
+        <h2>🔥 캠프 개요</h2>
+        <div class="info-card">
+            <p><strong>일시:</strong> 2026. 7. 21.(화) ~ 7. 22.(수), 1박2일</p>
+            <p><strong>집결:</strong> 7/21(화) 아침 8:30까지 학교 본관 앞에 모임</p>
+            <p><strong>복장:</strong> 상의(청소년단 '26년 단체복), 하의(자유복), 운동화</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>🎒 준비물 체크리스트</h2>
+        <ul>
+            <li><strong>의류:</strong> 상·하의 여벌 옷, 속옷, 양말 등<br><span style="font-size:0.85em; color:#666;">※ 1일차 단체복 착용</span></li>
+            <li><strong>세면도구:</strong> 치약·칫솔, 샴푸, 린스, 수건 등<br><span style="font-size:0.85em; color:#666;">※ 비누 각 실당 1개 제공, 헤어 드라이기 필요 시 지참</span></li>
+            <li><strong>기타용품:</strong> 개인 상비약(지속적으로 복용 중인 약품), 개인 물병</li>
+            <li>자외선 차단제, 모기 기피제, 휴대폰 충전기 등 기타 필요 물품</li>
+        </ul>
+        <p style="font-size: 0.85rem; color: #E53935; font-weight: bold; margin-top: 10px;">※ 운영본부 - 일반 상비약(타이레놀, 소염제, 소화제 등) 구비</p>
+    </div>
+
+    <div class="section">
+        <h2>🚨 주의사항 (필독)</h2>
+        <div class="alert-box">
+            <ul style="margin:0; padding-left: 15px;">
+                <li>주류, 담배, 라이터 등 소지 금지</li>
+                <li>귀중품 지참 금지</li>
+                <li>식중독 예방을 위해 <strong>개별 음식물 지참 절대 금지</strong></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>📅 세부 일정</h2>
+        <div class="tabs">
+            <!-- onclick 속성에 this를 추가하여 현재 클릭된 버튼 정보를 정확하게 자바스크립트로 전달합니다. -->
+            <button class="tab-btn active" onclick="showTab(this, 'day1')">1일차 (7.21 화)</button>
+            <button class="tab-btn" onclick="showTab(this, 'day2')">2일차 (7.22 수)</button>
+        </div>
+
+        <div id="day1" class="tab-content active">
+            <div class="timeline-item"><div class="time">08:30~</div><div class="desc"><strong>차량 이동</strong><br><span style="font-size:0.8em; color:#666;">8:30까지 학교 본관 앞</span></div></div>
+            <div class="timeline-item"><div class="time">09:40~</div><div class="desc">일정 안내 및 안전교육</div></div>
+            <div class="timeline-item"><div class="time">10:00~</div><div class="desc"><strong>입소식</strong><br><span style="font-size:0.8em; color:#666;">훈련센터 1층 대강당</span></div></div>
+            <div class="timeline-item"><div class="time">10:20~</div><div class="desc">스트레칭 및 소방훈련체험<br><span style="font-size:0.8em; color:#666;">교육훈련센터</span></div></div>
+            <div class="timeline-item"><div class="time">12:20~</div><div class="desc">식당 이동 및 중식<br><span style="font-size:0.8em; color:#666;">식사: 12:30~</span></div></div>
+            <div class="timeline-item"><div class="time">13:20~</div><div class="desc">차량 이동<br><span style="font-size:0.8em; color:#666;">훈련센터 → 시민안전테마파크</span></div></div>
+            <div class="timeline-item"><div class="time">14:00~</div><div class="desc"><strong>소방안전체험</strong><br><span style="font-size:0.8em; color:#666;">시민안전테마파크</span></div></div>
+            <div class="timeline-item"><div class="time">16:00~</div><div class="desc">차량 이동<br><span style="font-size:0.8em; color:#666;">테마파크 → 군위군청소년수련원</span></div></div>
+            <div class="timeline-item"><div class="time">17:00~</div><div class="desc">숙소 배정 및 짐 정리</div></div>
+            <div class="timeline-item"><div class="time">17:50~</div><div class="desc">석식 및 휴식</div></div>
+            <div class="timeline-item"><div class="time">19:00~</div><div class="desc"><strong>[특강]</strong> 진로탐색 및 서번트 리더십 교육</div></div>
+            <div class="timeline-item"><div class="time">20:00~</div><div class="desc">어울림 한마당</div></div>
+            <div class="timeline-item"><div class="time">21:00~</div><div class="desc">간식 시간</div></div>
+            <div class="timeline-item"><div class="time">21:30~</div><div class="desc">취침 준비 및 취침</div></div>
+        </div>
+
+        <div id="day2" class="tab-content">
+            <div class="timeline-item"><div class="time">07:00~</div><div class="desc">기상 및 인원확인</div></div>
+            <div class="timeline-item"><div class="time">08:00~</div><div class="desc">조식</div></div>
+            <div class="timeline-item"><div class="time">09:00~</div><div class="desc">소방경연대회 사전 설명 및 연습</div></div>
+            <div class="timeline-item"><div class="time">10:00~</div><div class="desc"><strong>소방경연대회</strong></div></div>
+            <div class="timeline-item"><div class="time">11:30~</div><div class="desc">퇴소 준비</div></div>
+            <div class="timeline-item"><div class="time">12:00~</div><div class="desc">퇴소식 및 기념촬영</div></div>
+            <div class="timeline-item"><div class="time">12:30~</div><div class="desc"><strong>차량 이동 (귀교)</strong><br><span style="font-size:0.8em; color:#666;">도착 시 해산</span></div></div>
+        </div>
+    </div>
+
+    <div class="contact-footer">
+        <div>
+            <div style="font-size: 0.8rem; color: #666;">캠프 인솔교사</div>
+            <strong style="color: #333;">구양회 선생님</strong>
+        </div>
+        <!-- 전화번호와 버튼을 나란히 배치 -->
+        <div style="display: flex; align-items: center; gap: 8px;">
+            <span style="font-size: 0.85rem; font-weight: bold; color: #555; letter-spacing: -0.5px;">010-2560-9149</span>
+            <a href="tel:010-2560-9149" class="call-btn">📞 전화하기</a>
+        </div>
+    </div>
+
+</div>
+
+<script>
+    // 탭 메뉴 전환 스크립트 수정 (호환성 개선)
+    function showTab(btn, dayId) {
+        // 모든 탭 컨텐츠 숨기기
+        var contents = document.getElementsByClassName('tab-content');
+        for (var i = 0; i < contents.length; i++) {
+            contents[i].classList.remove('active');
+        }
+        
+        // 모든 버튼 비활성화
+        var btns = document.getElementsByClassName('tab-btn');
+        for (var i = 0; i < btns.length; i++) {
+            btns[i].classList.remove('active');
+        }
+        
+        // 선택한 탭 보이기 및 클릭된 버튼 활성화
+        document.getElementById(dayId).classList.add('active');
+        btn.classList.add('active'); // 버그 수정: 전달받은 btn 객체를 사용하여 오류 완벽 차단
+    }
+</script>
+
+</body>
+</html>
